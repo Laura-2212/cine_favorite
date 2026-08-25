@@ -121,7 +121,7 @@ class _FavoritesPageState
 
                 if (movie.rating > 0)
                   Text(
-                    '⭐ ${movie.rating}',
+                    ' ${movie.rating}',
                   ),
 
                 IconButton(

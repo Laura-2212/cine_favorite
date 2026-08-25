@@ -59,7 +59,7 @@ class _MovieDetailPageState
       SnackBar(
         content: Text(
           favorite
-              ? 'Adicionado aos favoritos ❤️'
+              ? 'Adicionado aos favoritos '
               : 'Removido dos favoritos',
         ),
       ),
@@ -148,8 +148,8 @@ class _MovieDetailPageState
 
             Text(
               movie.type == 'movie'
-                  ? '🎬 Filme'
-                  : '📺 Série',
+                  ? ' Filme'
+                  : ' Série',
             ),
 
             const SizedBox(height: 20),

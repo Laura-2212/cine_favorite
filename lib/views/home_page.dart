@@ -151,8 +151,8 @@ class _HomePageState extends State<HomePage> {
       appBar: AppBar(
         title: Text(
           currentIndex == 0
-              ? '🎬 CineFavorite'
-              : '❤️ Favoritos',
+              ? ' CineFavorite'
+              : ' Favoritos',
         ),
 
         actions: [

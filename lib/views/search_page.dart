@@ -138,8 +138,8 @@ class _SearchPageState extends State<SearchPage> {
 
                           Text(
                             movie.type == 'movie'
-                                ? '🎬 Filme'
-                                : '📺 Série',
+                                ? ' Filme'
+                                : ' Série',
                           ),
 
                           const SizedBox(height: 8),
